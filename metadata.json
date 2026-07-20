@@ -1,0 +1,6 @@
+{
+  "name": "Taverna do Dragão (RPG Virtual)",
+  "description": "Aplicativo web para RPG de mesa com painel de Mestre e Jogador, rolagens de dados em tempo real e visualização de PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

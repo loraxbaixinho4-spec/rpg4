@@ -1,0 +1,27 @@
+{
+  "rules": {
+    "schema": {
+      "players": {
+        "type": "collection",
+        "fields": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "hp": { "type": "number" },
+          "maxHp": { "type": "number" },
+          "notes": { "type": "string", "optional": true },
+          "lastRoll": { "type": "number", "optional": true },
+          "avatarUrl": { "type": "string", "optional": true },
+          "roomCode": { "type": "string" },
+          "lastSeen": { "type": "number" }
+        }
+      }
+    },
+    "accessRules": [
+      {
+        "path": "players/{playerId}",
+        "read": "true",
+        "write": "true"
+      }
+    ]
+  }
+}
